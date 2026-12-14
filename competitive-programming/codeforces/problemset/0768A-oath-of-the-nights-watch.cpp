@@ -7,6 +7,7 @@
  * Tags    : sorting
  */
 #include<iostream>
+#include<algorithm> // FIX: needed for sort
 using namespace std;
 
 int main()
