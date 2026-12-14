@@ -1,5 +1,8 @@
 # DSA for coding interviews — 22 patterns, 200+ tested solutions
 
+> 🟧 Every `problems/NNNN-*.cpp` here is **LeetCode problem NNNN**. Codeforces/AtCoder/beecrowd solutions are in
+> [`competitive-programming/`](../competitive-programming/). Full list by platform: [PROBLEMS-INDEX.md](../PROBLEMS-INDEX.md).
+
 Every topic folder has:
 
 * **README.md**: beginner intuition with a real-life analogy and a dry run, signals that point to the pattern,

@@ -52,3 +52,7 @@ int main() {
 * No stdin reading in `dsa/` or `cp-templates/` files.
 * Linked-list and tree problems define their own `ListNode` / `TreeNode` plus small build helpers in the same file,
   because each file must be self-contained.
+
+## After adding or renaming a solution
+
+Run `node scripts/gen-index.js` to regenerate [PROBLEMS-INDEX.md](PROBLEMS-INDEX.md). CI fails if it is out of date.

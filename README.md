@@ -8,6 +8,18 @@ and sheet solutions, and guides for the hiring process, behavioral, system desig
 
 Every `.cpp` here is compiled by CI on each push, and every interview solution also runs its own tests.
 
+## Where is what? (LeetCode vs Codeforces vs others)
+
+| Platform | Folder | Full list |
+|---|---|---|
+| 🟧 **LeetCode**: 202 interview problems | [`dsa/<topic>/problems/`](dsa/); the file `NNNN-title.cpp` is LeetCode #NNNN | [PROBLEMS-INDEX → LeetCode](PROBLEMS-INDEX.md#leetcode) |
+| 🟦 **Codeforces** | [`competitive-programming/codeforces/`](competitive-programming/codeforces/) (+ some in `bootcamp-contests/`) | [→ Codeforces](PROBLEMS-INDEX.md#codeforces) |
+| 🟦 **Assiut newcomers sheets** (Codeforces group) | [`competitive-programming/assiut-newcomers-sheet/`](competitive-programming/assiut-newcomers-sheet/) | [→ Assiut](PROBLEMS-INDEX.md#assiut-newcomers-sheets-codeforces-group) |
+| ⬛ **AtCoder** · 🟩 **beecrowd** · ⬜ HackerRank/UVa | [`competitive-programming/`](competitive-programming/) | [→ AtCoder](PROBLEMS-INDEX.md#atcoder) |
+| 📚 **CSES** + extra practice (links only) | "Practice ladder" in each `dsa/<topic>/README.md`, [first 100 problems](00-start-here/05-first-100-problems.md) | – |
+
+👉 **[PROBLEMS-INDEX.md](PROBLEMS-INDEX.md)** lists every solved problem, grouped by platform, with the problem link and solution file.
+
 ## Start here
 
 | If you are… | Go to |
@@ -31,7 +43,9 @@ cp-templates/             contest library: DSU, segment tree, Dijkstra, LCA, mod
 competitive-programming/  my 190 solutions: Codeforces, AtCoder, beecrowd, Assiut sheets, bootcamp contests
 interview/                Google hiring process, 45-min coding framework, behavioral, system design, CS Q&A
 resources/                curated free resources
+PROBLEMS-INDEX.md         every solved problem grouped by platform (generated)
 scripts/check.sh          compiles everything (used by CI)
+scripts/gen-index.js      regenerates PROBLEMS-INDEX.md
 ```
 
 ## The 22 DSA patterns
