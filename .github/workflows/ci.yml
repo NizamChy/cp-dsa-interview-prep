@@ -13,3 +13,5 @@ jobs:
         run: g++ --version
       - name: Compile and self-test every solution
         run: bash scripts/check.sh
+      - name: PROBLEMS-INDEX.md is up to date
+        run: node scripts/gen-index.js --check
