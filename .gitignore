@@ -1,0 +1,17 @@
+# build outputs
+*.exe
+*.out
+*.o
+a
+a.exe
+bin/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# local test IO
+input.txt
+output.txt
